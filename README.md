@@ -95,4 +95,4 @@ pip install astropy photutils scipy matplotlib numpy
 
 ---
 
-**Contributed by** Tarun Kumar
+**Written by** Tarun Kumar
